@@ -8,4 +8,4 @@ Subject/Keywords: rice, genomic variants, high throughput sequencing
 
 ##NEON microbial data
 Creator: Lee Stanish
-Description: 
+Description: Microbial metagenomic sequence data plus associated environmental data.
