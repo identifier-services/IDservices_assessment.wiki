@@ -9,3 +9,8 @@ Subject/Keywords: rice, genomic variants, high throughput sequencing
 ##NEON microbial data
 Creator: Lee Stanish
 Description: Microbial metagenomic sequence data plus associated environmental data.
+
+##i5K data
+Creator: Various at USDA
+Contact: Cyndy Parr
+Description: 5000 insect genomes in various states of completion. Will need to store sequence data in USDA library, in NCBI, maybe in iPlant.
