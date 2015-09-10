@@ -42,5 +42,21 @@ The fastq files are in following directory : /corral-tacc/tacc/iplant/vaughn/spr
 
 There are two paired-ended fastq files for each genotype [genotype]_all3_R1_val_1.fq and [genotype]_all3_R2_val_2.fq
 
+##Lungmap images and RNA sequences
+
 The way to convert .sra to .fastq (same as .fq) is use fastq-dump from sratoolkit. 
 We have sratoolkit installed on our system and the instructions on how to use it can be found in this link http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=toolkit_doc&f=fastq-dump
+
+The test case that we discussed that appeared to be most appropriate is part of the NHLBI LungMAP initiative (http://grants.nih.gov/grants/guide/rfa-files/RFA-HL-14-008.html).  TACC is a participant in one of the LungMAP research centers (the one led by Pacific Northwest National Laboratory (PNNL)) – the Center for Lung Imaging and Omics.  The data I work with here at TACC as part of this Center is the imaging data.
+
+
+LungMAP is focused on the development of the Lung around the time of alveolarization – that is, just before and after birth.  Understanding the development of the lung at this time point is important for many reasons, but especially for developing better treatments and procedures for working with babies born prematurely.  LungMAP data is collected from mouse and human.
+
+
+Imaging data for this center is collected at Baylor College of Medicine (BCM) and PNNL.  Both locations upload their images to an iPlant account which is linked to iPlant’s Bisque online image viewer. I upload metadata to go with the images. Once image data has been inspected, cleaned, and approved by me, I send it to a LungMAP data coordinating center (DCC) which then makes it publicly available at www.lungmap.net .
+
+ 
+BCM is collecting High-Throughput mRNA in situ Hybridization (HT-ISH) images.  Basically, a thin slice of lung tissue is marked for a specific gene, and cells that contain that gene transcript show up with a dark purple marker.  This gene probe has a specific RNA sequence that needs to be tracked.  A gene could potentially have multiple different probes designed for that gene, each performing differently.    The images produced need to be tracked along with its metadata, and there may be multiple version of the image if any editing was performed (contrast enhancement; cropping).  The tissue specimen needs to be tracked along with its metadata.
+
+ 
+Images from PNNL are a type of mass-spec imaging.  This method essentially produces hundreds of images from a single tissue section.  Like HT-ISH, the specimen information needs to be tracked, and the images with metadata needs to be tracked.
