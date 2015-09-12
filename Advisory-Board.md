@@ -8,3 +8,14 @@ Christine Laney, NEON,
 Lee Stanish, NEON  
 
 ### Roles
+#### long term preservation and authenticity
+Bryan, Jennifer
+
+#### access and publication  
+John K., Matt
+
+#### life cycle  
+John D., Christine
+
+#### identity  
+Lee
