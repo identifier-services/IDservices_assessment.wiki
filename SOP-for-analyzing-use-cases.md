@@ -3,3 +3,4 @@
 3. Map files to data model
 4. Extract identifier requirements (including location and identity)
 5. Review with contributor 
+6. Refine based on feedback
