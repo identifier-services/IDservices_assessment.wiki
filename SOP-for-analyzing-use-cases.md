@@ -7,6 +7,8 @@
 7. Cooperation between data contributor and curators to accomplish tasks
 8. Evaluation
 
+2,3, and 4 will happen iteratively and at the same time.
+
 ## 1. Collect description of data 
 * See descriptions at [Data-Soureces-Use-Cases] (https://github.com/identifier-services/IDservices_assessment/wiki/Data-Soureces-Use-Cases).
 * Get description of project and data from contributor.
@@ -23,13 +25,15 @@
 * Provide project metadata on sheet 1, mappings on sheet 2.
 * Commit and push changes regularly.
 
-## Extract identifier requirements and define tasks
+* Adjust data model as needed.
+
+## 4. Extract identifier requirements and define tasks
 
 
-## Review with requirements and tasks contributor 
+## 5. Review with requirements and tasks contributor 
 
 
-## Technical implementation of tasks
+## 6. Technical implementation of tasks
 
 
 ## Cooperation between data contributor and curators to accomplish tasks
