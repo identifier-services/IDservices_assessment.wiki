@@ -2,6 +2,7 @@ Use this page to provide a brief description of datasets that may be used to tes
 
 ## Rice variation data
 Creator: Jorge Duitama 
+
 Description: Genomic variation obtained from analysis of high throughput sequencing (HTS) illumina data for 94 varieties of Oryza sativa and 10 wild relatives from O. rufipogon and O. nivara. The 94 O. sativa varieties include 21 latin american elite cultivars from the CIAT rice breeding program, 33 north american elite cultivars from USDA, as well as 40 landraces and 10 wild relatives sequenced and previously analyzed (doi: 10.1038/nbt.2050). Raw sequencing data was analyzed using the NGSEP pipeline (http://sourceforge.net/projects/ngsep/). Details of the analysis and the main research outcomes obtained from these data can be found here (doi: 10.1371/journal.pone.0124617). SNPs and small indels for the 104 varieties are provided as a single VCF file, whereas predictions of copy number variation (CNVs), large indels and inversions are provided as one file per sample in GFF format.
 
 Subject/Keywords: rice, genomic variants, high throughput sequencing
@@ -9,7 +10,17 @@ Subject/Keywords: rice, genomic variants, high throughput sequencing
 ##NEON microbial data
 
 Creator: Lee Stanish
-Description: Microbial metagenomic sequence data plus associated environmental data.
+
+Description: 
+
+Microbial data from the National Ecological Observatory Network (NEON) include soil and aquatic marker gene (16S and ITS) and metagenomic sequences using high-throughput Illumina sequencing, as well as relative abundance data of bacteria, archaea, and fungi using qPCR. Microbial community composition and diversity are assessed using marker gene sequence data, while additional measurements of functional composition and potential diversity are made on metagenomic data. 
+
+Currently, 16S gene sequence data are processed using the QIIME pipeline (v1.8), with closed-reference OTU clustering based on 97% sequence similarity using uclust, and sequence taxonomic identification carried out using the Greengenes database. 
+
+ITS sequence data are similarly processed using the QIIME pipeline (v1.8), with closed-reference OTU clustering based on 97% sequence similarity using uclust. Taxonomic identification was completed using the UNITE database. For both methods, sequences with <97% identity to their respective databases were discarded.
+
+Metagenomic sequences are processes using the default settings in MG-RAST. Taxonomic identifications are made using the refseq database and functional subsystems are generated using SEED.
+
 
 ##i5K data
 Creator: Various at USDA
@@ -20,6 +31,7 @@ Description: 5000 insect genomes in various states of completion. Will need to s
 ## 2 Maize Projects
 Creator: Nathan Springer
 
+Description: 
 
 My suggestion is that we start with two specific projects.  One of these projects is somewhat mature and has recently been published.  I would like to get identifiers for some of the final files used in this project and find ways to deposit/create access to these files.  The other project is in progress and will have some distinct files created.  For each project I will describe the data and some of our goals. 
 
