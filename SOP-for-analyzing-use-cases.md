@@ -8,12 +8,16 @@
 8. Evaluation
 
 ## Collect description of data 
-See descriptions at (Data-Soureces-Use-Cases)
+See descriptions at [Data-Soureces-Use-Cases] (https://github.com/identifier-services/IDservices_assessment/wiki/Data-Soureces-Use-Cases).
 
 ## Create user narrative (describe workflow)
-
+* Get description of project and data from contributor.
+* Review and request any additional information needed to clarify.
 ## Map to data model
-
+* Use entity_mapping_template.xlsx spreadsheet in model (link).
+* Save template as casename_entities.xlsx in the same folder.
+* Provide project metadata on sheet 1, mappings on sheet 2.
+* Commit and push changes regularly.
 
 ## Extract identifier requirements and define tasks
 
