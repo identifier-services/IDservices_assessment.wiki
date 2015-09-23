@@ -1,6 +1,7 @@
-We will use the issue tracker associated with this repository for feedback and communication among team members. You will need a Github account to post on the Issue tracker, so if you do not have one, please get one ASAP.
+We will use the issue tracker associated with this repository for feedback and communication among team members. All Advisory Committee members have been invited to join the "advisoryboard" team, which provides write permission to this repository. Feedback will also be gathered at quarterly meetings. The next meeting is scheduled for December, 2015.
 
-Quarterly meetings of AC
+##Using the issue tracker for feeback
 
-We will send tasks (from proposal) to AC members for review
+##Quarterly meetings of AC
+We will send tasks to AC members for review before each meeting
 
