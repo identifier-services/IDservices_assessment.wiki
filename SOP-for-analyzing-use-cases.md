@@ -7,13 +7,15 @@
 7. Cooperation between data contributor and curators to accomplish tasks
 8. Evaluation
 
-## Collect description of data 
-See descriptions at [Data-Soureces-Use-Cases] (https://github.com/identifier-services/IDservices_assessment/wiki/Data-Soureces-Use-Cases).
-
-## Create user narrative (describe workflow)
+## 1. Collect description of data 
+* See descriptions at [Data-Soureces-Use-Cases] (https://github.com/identifier-services/IDservices_assessment/wiki/Data-Soureces-Use-Cases).
 * Get description of project and data from contributor.
 * Review and request any additional information needed to clarify.
-## Map to data model
+
+## 2. Create user narrative (describe workflow)
+* 
+
+## 3. Map to data model
 * Use [entity_mapping_template.xlsx] (https://github.com/identifier-services/IDservices_assessment/blob/master/docs/test_case_mappings/entity_mapping_template.xlsx) spreadsheet to map test case to entities in the data model.
 * Save template as casename_entities.xlsx in the same folder.
 * Provide project metadata on sheet 1, mappings on sheet 2.
