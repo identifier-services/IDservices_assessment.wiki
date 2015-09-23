@@ -13,7 +13,9 @@
 * Review and request any additional information needed to clarify.
 
 ## 2. Create user narrative (describe workflow)
-* 
+* Timeline
+* Location of data
+* Basically, a description of what the user will be doing.
 
 ## 3. Map to data model
 * Use [entity_mapping_template.xlsx] (https://github.com/identifier-services/IDservices_assessment/blob/master/docs/test_case_mappings/entity_mapping_template.xlsx) spreadsheet to map test case to entities in the data model.
