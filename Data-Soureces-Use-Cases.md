@@ -21,6 +21,12 @@ ITS sequence data are similarly processed using the QIIME pipeline (v1.8), with 
 
 Metagenomic sequences are processes using the default settings in MG-RAST. Taxonomic identifications are made using the refseq database and functional subsystems are generated using SEED.
 
+Sequence data is at: all on FTP site, some on Lee's computer, some on network drive at NEON, that which has been processed through MGRAST are all there on an FTP. Lee will look into moving all sequence data to iPlant as a short- to medium-term home.
+
+Other types of related data - lots of it. Not yet squared away about what formats it will be in. All sequences are linked to samples via IDs from public databases (like MG-RAST). Still need to be linked with metadata housed at NEON.
+
+Will eventually have sequences for ~140 metagenomes and ~1500 marker gene samples.
+
 
 ##i5K data
 Creator: Various at USDA
