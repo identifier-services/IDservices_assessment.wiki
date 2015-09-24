@@ -24,8 +24,10 @@ Metagenomic sequences are processes using the default settings in MG-RAST. Taxon
 
 ##i5K data
 Creator: Various at USDA
-Contact: Cyndy Parr
+Contact: Cyndy Parr USDA NAL, Monica Poelchau USDA-ARS
 Description: 5000 insect genomes in various states of completion. Will need to store sequence data in USDA library, in NCBI, maybe in iPlant.
+
+RW will contact in mid-October.
 
 
 ## 2 Maize Projects
