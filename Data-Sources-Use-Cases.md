@@ -8,20 +8,16 @@ Description: Genomic variation obtained from analysis of high throughput sequenc
 Subject/Keywords: rice, genomic variants, high throughput sequencing
 
 ##NEON microbial data
-
 Creator: Lee Stanish
 
 Description: 
+Soil microbial diversity and gene composition data from the National Ecological Observatory Network (NEON) were obtained using high-throughput Illumina sequencing. Marker gene sequences from the 16S ribosomal RNA gene produced relative abundance data of bacteria and archaea. Shotgun metagenomic sequencing was used to determine gene composition of soil microbial assemblages. 
 
-Microbial data from the National Ecological Observatory Network (NEON) include soil and aquatic marker gene (16S and ITS) and metagenomic sequences using high-throughput Illumina sequencing, as well as relative abundance data of bacteria, archaea, and fungi using qPCR. Microbial community composition and diversity are assessed using marker gene sequence data, while additional measurements of functional composition and potential diversity are made on metagenomic data. 
+16S gene sequence data in fastq format were processed using the QIIME pipeline (v1.8). Briefly, sequence files are demultiplexed to separate sequences by sample. Demultiplexed sequences are passed through the QIIME pipeline with closed-reference OTU clustering based on 97% sequence similarity using uclust, and taxonomic identification carried out using the Greengenes database. 
 
-Currently, 16S gene sequence data are processed using the QIIME pipeline (v1.8), with closed-reference OTU clustering based on 97% sequence similarity using uclust, and sequence taxonomic identification carried out using the Greengenes database. 
+Demultiplexed metagenomic sequences in fastq format are processed using the default settings in MG-RAST. Taxonomic identifications are made using the refseq database and functional subsystems are generated using SEED.
 
-ITS sequence data are similarly processed using the QIIME pipeline (v1.8), with closed-reference OTU clustering based on 97% sequence similarity using uclust. Taxonomic identification was completed using the UNITE database. For both methods, sequences with <97% identity to their respective databases were discarded.
-
-Metagenomic sequences are processes using the default settings in MG-RAST. Taxonomic identifications are made using the refseq database and functional subsystems are generated using SEED.
-
-Sequence data is at: all on FTP site, some on Lee's computer, some on network drive at NEON, that which has been processed through MGRAST are all there on an FTP. Lee will look into moving all sequence data to iPlant as a short- to medium-term home.
+All sequence data is at: all on FTP site, some on Lee's computer, some on network drive at NEON, that which has been processed through MGRAST are all there on an FTP. Lee will look into moving all sequence data to iPlant as a short- to medium-term home.
 
 Other types of related data - lots of it. Not yet squared away about what formats it will be in. All sequences are linked to samples via IDs from public databases (like MG-RAST). Still need to be linked with metadata housed at NEON.
 
