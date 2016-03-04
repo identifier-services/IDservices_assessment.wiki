@@ -17,11 +17,11 @@ Soil microbial diversity and gene composition data from the National Ecological 
 
 Demultiplexed metagenomic sequences in fastq format are processed using the default settings in MG-RAST. Taxonomic identifications are made using the refseq database and functional subsystems are generated using SEED.
 
-All sequence data is at: all on FTP site, some on Lee's computer, some on network drive at NEON, that which has been processed through MGRAST are all there on an FTP. Lee will look into moving all sequence data to iPlant as a short- to medium-term home.
+Currently, all sequence data are on a secure FTP site with restricted access, as well as on a network drive at NEON. The metagenomic data also are located on MGRAST and are accessioned.
 
-Other types of related data - lots of it. Not yet squared away about what formats it will be in. All sequences are linked to samples via IDs from public databases (like MG-RAST). Still need to be linked with metadata housed at NEON.
+A suite of environmental metadata also exist at NEON on networked drives. The publically available sequences at MG-RAST are linked to NEON samples via sampleIDs. However, they are not linked with metadata housed at NEON.
 
-Will eventually have sequences for ~140 metagenomes and ~1500 marker gene samples.
+There are approximately ~140 metagenomes and ~1500 marker gene samples.
 
 
 ##i5K data
