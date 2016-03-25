@@ -49,6 +49,7 @@ This step maps instances of the project entities (e.g., data files, specimens, p
 ## 7. Evaluation
 * Developers and curators review implementation, adjust as necessary
 * Contributor reviews implementation
+
 Evaluation should be based on the following:
 * Are data and metadata accessible?
 * Does the data model make it easier for the contributor to manage their data?
