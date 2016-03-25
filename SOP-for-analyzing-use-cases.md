@@ -13,14 +13,14 @@ This is a description of what they will be doing or have done, including:
 * Processes involved in the project (analysis types)
 * Transitions (e.g., from private to public, unpublished to published)
 * Data types
-* Which data need to be kept long term 
+* Which data need to be kept long term and which can be discarded
 
 SOP: 
 * Get description of project and data from contributor.
 * Review and request any additional information needed to clarify.
 * Save description to wiki.
 * Contributor can edit the description directly on the wiki.
-* See examples at [Data-Soureces-Use-Cases] (https://github.com/identifier-services/IDservices_assessment/wiki/Data-Soureces-Use-Cases).
+* See examples at [Data-Sources-Use-Cases] (https://github.com/identifier-services/IDservices_assessment/wiki/Data-Soureces-Use-Cases).
 
 ## 2. Map project to data model
 Visually map the project-specific workflow. This can be done by the contributor or the contributor and curator together.
@@ -37,9 +37,9 @@ This step maps instances of the project entities (e.g., data files, specimens, p
 * Edit the Excel file to remove column D and rows 1-3. Save file as **casename_entities.csv** in same folder.
 
 ## 4. Collect metadata
-* Contributor provides dataset metadata for any DOIs using LINK.
+* Contributor provides dataset metadata for any DOIs using the [DOI DataCite template] (https://github.com/identifier-services/IDservices_assessment/blob/master/docs/metadata_files/DOI_datacite_metadata.csv).
 * Contributor provides any other metadata as CSV files.
-* Once portal is in place, metadata can be collected via the portal
+* Once portal is in place, metadata can be collected via the portal.
 
 ## 6. Define development tasks
 * Curator works with developers to integrate test case into the ID Services framework 
