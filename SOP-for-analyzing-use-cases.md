@@ -24,6 +24,8 @@ SOP:
 ## 2. Map project to data model
 Visually map the project-specific workflow. This can be done by the contributor or the contributor and curator together.
 * Should be done using VUE. Use the genomic-entities.vue (ADD LINK) file as a guide, but only include the entities you need.
+* All use cases will include a project (generally a single project per use case).
+* Most use cases will include one or more datasets, specimens, and data of some sort.
 * If the master file is missing entities, add them to your map, and file an issue requesting new entities
 * Save final workflow as **casename_workflow.vue** and  **casename_workflow.pdf** in the testcase_workflow_diagrams folder.
 * See [maize example] (https://github.com/identifier-services/IDservices_assessment/blob/master/docs/testcase_workflow_diagrams/maize_diverse_workflow.pdf).
@@ -38,6 +40,7 @@ This step maps instances of the project entities (e.g., data files, specimens, p
 ## 4. Collect metadata
 * Contributor provides dataset metadata for any DOIs using the [DOI DataCite template] (https://github.com/identifier-services/IDservices_assessment/blob/master/docs/metadata_files/DOI_datacite_metadata.csv).
 * Contributor provides any other metadata as CSV files.
+* If any of the instances in the dataset ( 
 * Once portal is in place, metadata can be collected via the portal.
 
 ## 5. Define development tasks
