@@ -25,7 +25,7 @@ SOP:
 Visually map the project-specific workflow. This can be done by the contributor or the contributor and curator together.
 * Should be done using VUE. Use the genomic-entities.vue (ADD LINK) file as a guide, but only include the entities you need.
 * If the master file is missing entities, add them to your map, and file an issue requesting new entities
-* Save final workflow as VUE and PDF in the testcase_workflow_diagrams folder
+* Save final workflow as **casename_workflow.vue** and  **casename_workflow.pdf** in the testcase_workflow_diagrams folder.
 * See [maize example] (https://github.com/identifier-services/IDservices_assessment/blob/master/docs/testcase_workflow_diagrams/Workflow_maize_tilefiles.pdf).
 * Ramona to update master file as needed.
 
