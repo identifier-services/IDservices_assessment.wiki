@@ -1,10 +1,11 @@
 1. Create user narrative (describe workflow)
 2. Map project to data model
 3. Extract identifier requirements
-4. Collect project metadata 
-5. Define development tasks
-6. Technical implementation of tasks
-7. Evaluation
+4.  Collect data locations
+5. Collect project metadata 
+6. Define development tasks
+7. Technical implementation of tasks
+8. Evaluation
 
 ## 1. Create user narrative (describe workflow)
 This is a description of what they will be doing or have done, including:
@@ -37,19 +38,25 @@ This step maps instances of the project entities (e.g., data files, specimens, p
 * Save template as **casename_entities.xlsx** in the same folder.
 * Edit the Excel file to remove column D and rows 1-3. Save file as **casename_entities.csv** in same folder.
 
-## 4. Collect metadata
+## 4.  Collect data locations
+* Create a text file with the locations (URIs) of any elements of the dataset.
+* If the same object has multiple locations, specify that here.
+* Save the text file as **casename_file_locations.txt** in the file_locations folder.
+
+
+## 5. Collect metadata
 * Contributor provides dataset metadata for any DOIs using the [DOI DataCite template] (https://github.com/identifier-services/IDservices_assessment/blob/master/docs/metadata_files/DOI_datacite_metadata.csv).
 * Contributor provides any other metadata as CSV files.
-* If any of the instances in the dataset ( 
+* If any of the specimens have external identifiers, please supply those in the metadata folder, in a file with the specimen metadata.
 * Once portal is in place, metadata can be collected via the portal.
 
-## 5. Define development tasks
+## 6. Define development tasks
 * Curator works with developers to review use case and determine use case requirements 
 
-## 6. Technical implementation of tasks
+## 7. Technical implementation of tasks
 * Developers integrate requirements from use case into the IDServices framework.
 
-## 7. Evaluation
+## 8. Evaluation
 * Developers and curators review implementation, adjust as necessary
 * Contributor reviews implementation
 
