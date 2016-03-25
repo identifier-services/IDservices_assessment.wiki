@@ -54,7 +54,7 @@ This step maps instances of the project entities (e.g., data files, specimens, p
 * Curator works with developers to review use case and determine use case requirements 
 
 ## 7. Technical implementation of tasks
-* Developers integrate requirements from use case into the IDServices framework.
+* Developers integrate requirements from use case into the ID Services framework.
 
 ## 8. Evaluation
 * Developers and curators review implementation, adjust as necessary
@@ -63,3 +63,8 @@ This step maps instances of the project entities (e.g., data files, specimens, p
 Evaluation should be based on the following:
 * Are data and metadata accessible?
 * Does the data model make it easier for the contributor to manage their data?
+* Do identifier resolve? 
+* Are multiple copies of the same dataset correctly linked?
+* Is metadata sufficient?
+* How do the different identifier types function for the different entity types?
+--There probably will be more and different criteria as we move forward.
