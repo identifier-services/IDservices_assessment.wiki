@@ -67,4 +67,5 @@ Evaluation should be based on the following:
 * Are multiple copies of the same dataset correctly linked?
 * Is metadata sufficient?
 * How do the different identifier types function for the different entity types?
+
 --There probably will be more and different criteria as we move forward.
