@@ -40,13 +40,13 @@ This step maps instances of the project entities (e.g., data files, specimens, p
 * Contributor provides any other metadata as CSV files.
 * Once portal is in place, metadata can be collected via the portal.
 
-## 6. Define development tasks
+## 5. Define development tasks
 * Curator works with developers to review use case and determine use case requirements 
 
-## 7. Technical implementation of tasks
+## 6. Technical implementation of tasks
 * Developers integrate requirements from use case into the IDServices framework.
 
-## 8.  Evaluation
+## 7. Evaluation
 * Developers and curators review implementation, adjust as necessary
 * Contributor reviews implementation
 Evaluation should be based on the following:
