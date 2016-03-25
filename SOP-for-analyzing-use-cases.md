@@ -46,8 +46,9 @@ This step maps instances of the project entities (e.g., data files, specimens, p
 
 ## 5. Collect metadata
 * Contributor provides dataset metadata for any DOIs using the [DOI DataCite template] (https://github.com/identifier-services/IDservices_assessment/blob/master/docs/metadata_files/DOI_datacite_metadata.csv).
-* Contributor provides any other metadata as CSV files.
-* If any of the specimens have external identifiers, please supply those in the metadata folder, in a file with the specimen metadata.
+* Contributor provides any other metadata as CSV file(s).
+* If any of the specimens have external identifiers, please supply those in the metadata folder, in the file with the specimen metadata.
+* There can be separate metadata files for each type of entity (specimen, process, data) or it can all be in one file, as in [this example] (https://github.com/identifier-services/IDservices_assessment/blob/master/docs/metadata_files/maize_diverse_metadata.csv).
 * Once portal is in place, metadata can be collected via the portal.
 
 ## 6. Define development tasks
