@@ -1,29 +1,21 @@
-1. Collect description of data 
-2. Create user narrative (describe workflow)
-3. Map to data model
+1. Create user narrative (describe workflow)
+2. Map project to data model
+3. Collect description of data 
 4. Extract identifier requirements and define tasks
 5. Review with requirements and tasks contributor 
 6. Technical implementation of tasks
 7. Cooperation between data contributor and curators to accomplish tasks
 8. Evaluation
 
-2,3, and 4 will happen iteratively and at the same time.
-
-## 1. Collect description of data 
-* See descriptions at [Data-Soureces-Use-Cases] (https://github.com/identifier-services/IDservices_assessment/wiki/Data-Soureces-Use-Cases).
-* Get description of project and data from contributor.
-* Review and request any additional information needed to clarify.
-
-## 2. Create user narrative (describe workflow)
-* Basically, a description of what the user will be doing, including:
+## 1. Create user narrative (describe workflow)
+Basically, a description of what the user will be doing or has done, including:
 * Timeline
-* Processes involved in the project
+* Processes involved in the project (analysis types)
 * Transitions (e.g., from private to public, unpublished to published)
 * Data types
 * Which data need to be kept long term
-* Location(s) of data
 
-## 3. Map to data model
+## 2. Map project to data model
 ### Visually map the project specific workflow
 * Use the 
 ### Map actual data files to the workflow
@@ -34,6 +26,13 @@
 
 # Update master workflow
 * Adjust data model as needed.
+
+## 3. Collect description of data 
+* Locations of data
+See descriptions at [Data-Soureces-Use-Cases] (https://github.com/identifier-services/IDservices_assessment/wiki/Data-Soureces-Use-Cases).
+* Get description of project and data from contributor.
+* Review and request any additional information needed to clarify.
+
 
 ## 4. Extract identifier requirements and define tasks
 
