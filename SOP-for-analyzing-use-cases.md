@@ -4,8 +4,7 @@
 4. Collect project metadata 
 5. Define development tasks
 6. Technical implementation of tasks
-7. Cooperation between data contributor and curators to accomplish tasks
-8. Evaluation
+7. Evaluation
 
 ## 1. Create user narrative (describe workflow)
 This is a description of what they will be doing or have done, including:
@@ -42,12 +41,14 @@ This step maps instances of the project entities (e.g., data files, specimens, p
 * Once portal is in place, metadata can be collected via the portal.
 
 ## 6. Define development tasks
-* Curator works with developers to integrate test case into the ID Services framework 
+* Curator works with developers to review use case and determine use case requirements 
 
 ## 7. Technical implementation of tasks
+* Developers integrate requirements from use case into the IDServices framework.
 
-
-## 8. Cooperation between data contributor and curators to accomplish tasks
-
-
-## 9. Evaluation
+## 8.  Evaluation
+* Developers and curators review implementation, adjust as necessary
+* Contributor reviews implementation
+Evaluation should be based on the following:
+* Are data and metadata accessible?
+* Does the data model make it easier for the contributor to manage their data?
