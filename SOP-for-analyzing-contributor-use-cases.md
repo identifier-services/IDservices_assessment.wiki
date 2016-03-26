@@ -53,6 +53,7 @@ This step maps instances of the project entities (e.g., data files, specimens, p
 
 ## 6. Define development tasks
 * Curator works with developers to review use case and determine use case requirements 
+* **We will need to develop focused use cases for interaction with the UI or API.** These are quite different than the contributors' use cases.
 
 ## 7. Technical implementation of tasks
 * Developers integrate requirements from use case into the ID Services framework.
