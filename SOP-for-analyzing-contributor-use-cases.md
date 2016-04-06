@@ -59,6 +59,7 @@ This step maps instances of the project entities (e.g., data files, specimens, p
 
 ## 7. Technical implementation of tasks
 * Developers integrate requirements from use case into the ID Services framework.
+* Requirements should be identified in issues, so they can be closed when complete.
 
 ## 8. Evaluation
 * Developers and curators review implementation, adjust as necessary
