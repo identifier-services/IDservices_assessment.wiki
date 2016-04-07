@@ -17,14 +17,27 @@ See [this page] (http://ezid.cdlib.org/home/understanding) for more information 
 ##DOI - Digital Object Identifier
 A DOI is an identifier originating from the publishing world and in widespread use for journal articles. DOIs are becoming more common for datasets. DOIs become persistent when the objects and identifier forwarding information are maintained. Users of IDS will be able to request DOIs for datasets. These will be issued and maintained by CyVerse. For the life of this project, a landing page will be maintained by IDS.
 
+DOIs can be resolved via URLs by prepending http://doi.org/ to the DOI.
+
 ##URL/URI
-
-##NCBI BioProject 
-
-##NCBI BioSample
+URLs can be used on their own as identifiers. They may be permanent and redirectable, like PURLs. URLs also can be used to resolve some identifer types, by prepending a standard string (e.g., see below, or for DOIs). 
 
 ##NCBI SRA
-Any sequence registered in NCBI's Sequence Read Archive will have an SRA identifier.
+Any sequence registered in NCBI's Sequence Read Archive will have an SRA identifier. SRA identifier can begin with SRR, SRX, and possibly other strings. SRA identifiers do not resolve to the actual data files, but rather to a landing page, which has links to download instructions. Here are the instructions for [downloading using command line utilities] (http://www.ncbi.nlm.nih.gov/books/NBK158899/#SRA_download.downloading_sra_data_using).
+
+Before you can submit sequences to SRA, you must create a BioProject and a BioSample. CyVerse has tools to help with this process.
+
+An SRA identifier can be converted to a URL for the landing page by prending http://www.ncbi.nlm.nih.gov/sra/?term= to the ID.
+
+##NCBI BioProject 
+The identifier for a project in NCBI.
+
+For a bioproject URL, prepend http://www.ncbi.nlm.nih.gov/bioproject/ to the bioproject ID.
+
+##NCBI BioSample
+The identifier for a specimen registered with NCBI. There are standard metadata templates for Biosamples, which we will use for IDS.
+
+For a biosample URL, prepend http://www.ncbi.nlm.nih.gov/biosample/ to the biosample ID.
 
 ##Local identifier
 This is any string supplied by a user that they have used to identify an entity in their own lab. Local identifiers are not globally unique and not resolvable. Often, they encode information about the organism or experiment related to the entity. 
