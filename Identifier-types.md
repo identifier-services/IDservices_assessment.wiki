@@ -1,13 +1,17 @@
+#Creating and using identifiers in IDS (Identifier Services)
+Using Agave, we will create UUIDs for every entity in IDS. Users will have the opportunity to register additional existing identifiers for any entity and to request permanent identifiers (DOI or ARK) for some entity types. For some entity types, we may create additional identifiers for research purposes.
+
 #Identifier types in use in this project
 
-##UUIDs
-**Within Agave:**
+##UUID - Universally Unique Identifier
 
-**Within iPlant:** The UUID of an object is its identifier inside the data store.   It is invariant under all operations on that object. This means, for example if you have an CSV file in the data store, and you edit that file, it keeps the same UUID.  This can be a problem though. If you overwrite that csv file with an mp3 file, it is assumed to be the same object, but with different contents, keeping its original UUID. 
+**Within Agave:** Every object created with Agave gets a UUID. **Does this also include systems that are registered with Agave?** For some object types, UUIDs can be turned into URLs using a formula such as https://api.example.com/meta/v2/data/$UUID.
 
-##ARK
+**Within CyVerse:** The UUID of an object is its identifier inside the data store.   It is invariant under all operations on that object. This means, for example if you have an CSV file in the data store, and you edit that file, it keeps the same UUID.  This can be a problem though. If you overwrite that csv file with an mp3 file, it is assumed to be the same object, but with different contents, keeping its original UUID. 
 
-##DOI
+##ARK - Archival Resource Key
+
+##DOI - Digital Object Identifier
 
 ##URL/URI
 
