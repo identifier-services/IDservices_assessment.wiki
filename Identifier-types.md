@@ -10,8 +10,12 @@ Using Agave, we will create UUIDs for every entity in IDS. Users will have the o
 **Within CyVerse:** The UUID of an object is its identifier inside the data store.   It is invariant under all operations on that object. This means, for example if you have an CSV file in the data store, and you edit that file, it keeps the same UUID.  This can be a problem though. If you overwrite that csv file with an mp3 file, it is assumed to be the same object, but with different contents, keeping its original UUID. 
 
 ##ARK - Archival Resource Key
+ARK stands for "Archival Resource Key." It is an identifier originating from the library, archive and museum community. ARKs become persistent when the objects and identifier forwarding information are maintained. 
+
+See [this page] (http://ezid.cdlib.org/home/understanding) for more information on DOIs and ARKs.
 
 ##DOI - Digital Object Identifier
+A DOI is an identifier originating from the publishing world and in widespread use for journal articles. DOIs are becoming more common for datasets. DOIs become persistent when the objects and identifier forwarding information are maintained. Users of IDS will be able to request DOIs for datasets. These will be issued and maintained by CyVerse. For the life of this project, a landing page will be maintained by IDS.
 
 ##URL/URI
 
