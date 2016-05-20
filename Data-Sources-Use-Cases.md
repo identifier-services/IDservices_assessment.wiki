@@ -7,6 +7,13 @@ Description: Genomic variation obtained from analysis of high throughput sequenc
 
 Subject/Keywords: rice, genomic variants, high throughput sequencing
 
+###Status
+* Study is complete and published. 
+* Data is published in CyVerse and Dryad, has two DOIs.
+* Mapped to data model
+* This dataset was used to test the identity algorithms.
+* Once the portal is ready for user testing, we can ask Jorge to register his files.
+
 ##NEON microbial data
 Creator: Lee Stanish
 
@@ -23,25 +30,21 @@ A suite of environmental metadata also exist at NEON on networked drives. The pu
 
 There are approximately ~140 metagenomes and ~1500 marker gene samples.
 
-
-##i5K data
-Creator: Various at USDA
-Contact: Cyndy Parr USDA NAL, Monica Poelchau USDA-ARS
-Description: 5000 insect genomes in various states of completion. Will need to store sequence data in USDA library, in NCBI, maybe in iPlant.
-
-RW will contact in mid-October.
-
+###Status
+* Data generation is ongoing, but a public set of data is ready for testing.
+* Mapped to data model.
+* Need to assess user requirements.
 
 ## 2 Maize Projects
-Creator: Nathan Springer
+Creator: Nathan Springer, Jawon Song
 
 Description: 
 
 My suggestion is that we start with two specific projects.  One of these projects is somewhat mature and has recently been published.  I would like to get identifiers for some of the final files used in this project and find ways to deposit/create access to these files.  The other project is in progress and will have some distinct files created.  For each project I will describe the data and some of our goals. 
 
-Project 1.  WGBS (Whole genome bisulfite sequencing) for 5 diverse maize lines.  In this project (published under doi: 10.1104/pp.15.00052) we performed whole genome bisulfite sequencing for five maize genotypes.  this resulted in an SRA submission of five fastq files.  However, the majority of the manuscript is focused on analyses of 100bp tile files.  These files report the outcome of the alignment and analysis of methylation.  In each file we list the coordinates of the tile, the coverage and the percent methylation in each of three sequences contexts (CG, CHG and CHH).  These are the files that Matt and Jawon plan to use for ZED and would also be the files I would share with outside groups such as MaizeGDB.  Ideally, I'd like to have identifiers for these 100bp tile files that would allow them to be associated with the SRA and with a metadata description of how they were created.  this is particularly important as the same underlying data (the SRA) may be reused in the future to create a new 100bp tile file with altered algorithms or based on alignment to an updated reference sequence.  The manuscript can provide a good description of this dataset and both Qing and Jawon should know where the files for this project are.
+**Project 1. ** WGBS (Whole genome bisulfite sequencing) for 5 diverse maize lines.  In this project (published under doi: 10.1104/pp.15.00052) we performed whole genome bisulfite sequencing for five maize genotypes.  this resulted in an SRA submission of five fastq files.  However, the majority of the manuscript is focused on analyses of 100bp tile files.  These files report the outcome of the alignment and analysis of methylation.  In each file we list the coordinates of the tile, the coverage and the percent methylation in each of three sequences contexts (CG, CHG and CHH).  These are the files that Matt and Jawon plan to use for ZED and would also be the files I would share with outside groups such as MaizeGDB.  Ideally, I'd like to have identifiers for these 100bp tile files that would allow them to be associated with the SRA and with a metadata description of how they were created.  this is particularly important as the same underlying data (the SRA) may be reused in the future to create a new 100bp tile file with altered algorithms or based on alignment to an updated reference sequence.  The manuscript can provide a good description of this dataset and both Qing and Jawon should know where the files for this project are.
 
-Project 2.  WGBS for genotype PH207.  PH207 is a distinct maize genotype that is currently being used to create a de novo assembly.  In this case we have performed a WGBS and have a fastq file that will be deposited at SRA.  We will be making 100bp tile files two different ways.  In one case we will be aligning the reads to the B73 reference genome to make the data comparable with other genotypes.  However, we will also be aligning the reads to the PH207 reference.  These will create distinct outputs but both should be linked to the same underlying data and it would be nice to have identifiers for both.  This data will likely be part of a publication describing this de novo assembly.
+**Project 2.**  WGBS for genotype PH207.  PH207 is a distinct maize genotype that is currently being used to create a de novo assembly.  In this case we have performed a WGBS and have a fastq file that will be deposited at SRA.  We will be making 100bp tile files two different ways.  In one case we will be aligning the reads to the B73 reference genome to make the data comparable with other genotypes.  However, we will also be aligning the reads to the PH207 reference.  These will create distinct outputs but both should be linked to the same underlying data and it would be nice to have identifiers for both.  This data will likely be part of a publication describing this de novo assembly.
 
 I hope that helps get started and both Qing and Jawon should be able to assist with details.  Please let me know if we still should try to have a group call on Friday or not.  I will see if I can be available if we think that a call would be important.
 Details and collection access:
@@ -58,7 +61,15 @@ The fastq files are in following directory : /corral-tacc/tacc/iplant/vaughn/spr
 
 There are two paired-ended fastq files for each genotype [genotype]_all3_R1_val_1.fq and [genotype]_all3_R2_val_2.fq
 
+###Status
+* Study is complete and published. 
+* Variation data housed on Corral, but does not yet have a DOI. Sequence files on SRA.
+* Mapped to data model
+* User requirements assessed.
+
 ##Lungmap images and RNA sequences
+
+Creator: James Carson
 
 The way to convert .sra to .fastq (same as .fq) is use fastq-dump from sratoolkit. 
 We have sratoolkit installed on our system and the instructions on how to use it can be found in this link http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=toolkit_doc&f=fastq-dump
@@ -76,3 +87,17 @@ BCM is collecting High-Throughput mRNA in situ Hybridization (HT-ISH) images.  B
 
  
 Images from PNNL are a type of mass-spec imaging.  This method essentially produces hundreds of images from a single tissue section.  Like HT-ISH, the specimen information needs to be tracked, and the images with metadata needs to be tracked.
+
+###Status
+* Study is near completion. 
+* Image data house on Corral, to be published via CyVerse Bisque.
+* Mapped to data model.
+* Initial user requirements assessed. 
+
+##i5K data
+Creator: Various at USDA
+Contact: Cyndy Parr USDA NAL, Monica Poelchau USDA-ARS
+Description: 5000 insect genomes in various states of completion. Will need to store sequence data in USDA library, in NCBI, maybe in iPlant.
+
+###Status
+This use case is in reserve, in case we need more use cases.
