@@ -30,7 +30,14 @@ These will allow us to complete step 6 in the [SOP for contributor use cases] (h
 * user requests a DOI for the dataset, wants a separate PID for the variant file and one for the whole dataset containing the varient file plus six fastq files.
 
 ##Scenario 4
-
+* user creates a project
+* user registers 1000 image files store on CyVerse Bisque
+* user adds metadata for each image (not by hand, that is for sure!)
+* system prompts for specimen creation
+* user creates 250 specimens and associates them with 4 images each
+* user registers 1000 sequence files, and associates each one with a specimen
+* system automatically creates sequencing process IDs
+* user requests 20 PIDs for groups of images based on some metadata associated with those images
 
 ## Use Case 1
 
