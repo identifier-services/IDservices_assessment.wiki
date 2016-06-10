@@ -1,5 +1,35 @@
 These will allow us to complete step 6 in the [SOP for contributor use cases] (https://github.com/identifier-services/IDservices_assessment/wiki/SOP-for-analyzing-contributor-use-cases).
 
+# Simple user scenarios
+
+## Scenario 1
+* user creates a project
+* user registers a fastq file, adds metadata about file
+* system prompts to create specimen
+* user creates specimen, adds metadata
+* user registers another identifier for the same file
+* user creates a process, specifies fastq file as input, provides metadata about process
+* user registers 3 more fastq files, adds metadata
+* user creates 2 new specimens, one of which is associated with two of the fastq files
+* user creates 3 new instances of the same process, using each of the new fastq files as input
+* user registers data files as output of processes
+
+## Scenario 2
+* user creates a project
+* user adds 6 specimens, all metadata is the same for them, except one field is unique (local identifier)
+* user registers six sequence files, each associated with one of the specimens (is there a way that we can then automatically generate the process IDs, without them having to explicitly create processes?)
+* user registers a variation file
+* system prompts user to create process
+* user creates variant detection process, specifies 6 sequence files as input, variant file as output
+* user requests a DOI for the dataset, wants a separate PID for the variant file and one for the whole dataset containing the varient file plus six fastq files.
+
+## Scenario 3
+* user creates a project
+* user adds 8 specimens (6 raw and 2 pooled)
+* user creates to processes for specimen pooling. Each process has 3 specimens as input and one as output.
+* user creates 2 processes for metagenomic sequencing, specifies pooled specimens as input
+* user registers 2 new files and specifies that they are output of the metagenomic sequencing processes
+
 
 ## Use Case 1
 
@@ -20,8 +50,4 @@ Then the user has to select the files that he wants to register, which may be in
 
 Then the user wants to complete an action such as : verify that the files are in their location, or calculate a checksum for each file. Results need to be displayed  checksums for example need to be displayed and stored in our Agave metadata store, as the first verification for authenticity. In the future we can compare the checksums obtained for the same files or for the supposedly identical files that are in the different repositories. So actions can be – verify file location    - calculate checksum (for the first time) - check checksum   . We can also have actions to verify file size, in reality we need to keep that metadata, but I am afraid that may not mean much by itself, specially in files like Weijia is looking at that are the “same” but have different checksums and different sizes. 
 
-# Simple user scenarios
 
-## Scenario 1
-
-## Scenario 2
