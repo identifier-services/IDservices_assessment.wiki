@@ -19,3 +19,9 @@ System indicates that repository/ies can be accessed and displays the files/dire
 Then the user has to select the files that he wants to register, which may be in different repositories . So per location he/she will select one or more files and  mark them as any of the data model options that we provide – here we say that the 5 fastq files on corral correspond to the sequencing grouping. (t should be clear though to the system that  while belonging to a same project the files on Corral are located in a different place from other similar files like the fasta files on SRA, as they will be compared in the future, or may not be assigned a same DOI) 
 
 Then the user wants to complete an action such as : verify that the files are in their location, or calculate a checksum for each file. Results need to be displayed  checksums for example need to be displayed and stored in our Agave metadata store, as the first verification for authenticity. In the future we can compare the checksums obtained for the same files or for the supposedly identical files that are in the different repositories. So actions can be – verify file location    - calculate checksum (for the first time) - check checksum   . We can also have actions to verify file size, in reality we need to keep that metadata, but I am afraid that may not mean much by itself, specially in files like Weijia is looking at that are the “same” but have different checksums and different sizes. 
+
+# Simple user scenarios
+
+## Scenario 1
+
+## Scenario 2
