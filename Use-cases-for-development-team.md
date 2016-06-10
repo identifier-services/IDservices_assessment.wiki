@@ -16,6 +16,12 @@ These will allow us to complete step 6 in the [SOP for contributor use cases] (h
 
 ## Scenario 2
 * user creates a project
+* user adds 8 specimens (6 raw and 2 pooled)
+* user creates to processes for specimen pooling. Each process has 3 specimens as input and one as output.
+* user creates 2 processes for metagenomic sequencing, specifies pooled specimens as input
+* user registers 2 new files and specifies that they are output of the metagenomic sequencing processes* user creates a project
+
+## Scenario 3
 * user adds 6 specimens, all metadata is the same for them, except one field is unique (local identifier)
 * user registers six sequence files, each associated with one of the specimens (is there a way that we can then automatically generate the process IDs, without them having to explicitly create processes?)
 * user registers a variation file
@@ -23,12 +29,7 @@ These will allow us to complete step 6 in the [SOP for contributor use cases] (h
 * user creates variant detection process, specifies 6 sequence files as input, variant file as output
 * user requests a DOI for the dataset, wants a separate PID for the variant file and one for the whole dataset containing the varient file plus six fastq files.
 
-## Scenario 3
-* user creates a project
-* user adds 8 specimens (6 raw and 2 pooled)
-* user creates to processes for specimen pooling. Each process has 3 specimens as input and one as output.
-* user creates 2 processes for metagenomic sequencing, specifies pooled specimens as input
-* user registers 2 new files and specifies that they are output of the metagenomic sequencing processes
+##Scenario 4
 
 
 ## Use Case 1
