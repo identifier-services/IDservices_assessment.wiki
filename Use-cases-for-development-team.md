@@ -1,6 +1,6 @@
 These will allow us to complete step 6 in the [SOP for contributor use cases] (https://github.com/identifier-services/IDservices_assessment/wiki/SOP-for-analyzing-contributor-use-cases).
 
-# Simple user scenarios
+# User scenarios
 
 ## Scenario 1
 At least 90% of this is in place, so this should be possible by **August 1**.
@@ -57,14 +57,21 @@ The requirements for this are very similar to scenario 2. This should be ready b
 * system generated DOI and registers it with IDS
 
 ##Scenario 4
+This matches the requirements of the lung map use case. How will we handle the volume of files here? This should be done by **October 1**.
+
 * user creates a project
-* user registers 1000 image files store on CyVerse Bisque
+* user registers 1000 image files stored on CyVerse Bisque (URLs, but also an Agave system)
 * user adds metadata for each image (not by hand, that is for sure!)
 * system prompts for specimen creation
 * user creates 250 specimens and associates them with 4 images each
 * user registers 1000 sequence files, and associates each one with a specimen
 * system automatically creates sequencing process IDs
-* user requests 20 PIDs for groups of images based on some metadata associated with those images
+* user creates 250 datasets. Each dataset contains the images from a single specimen.
+* user requests PIDs for each of the 250 datasets
+* user creates 10 datasets of 100 images, each based on a development stage/specimen combination
+* user requests 10 DOIs for the above datasets. 
+* system gathers metadata for user to review
+* system generates DOIs and registers them with IDS
 
 
 ## Use Case 1
