@@ -3,31 +3,58 @@ These will allow us to complete step 6 in the [SOP for contributor use cases] (h
 # Simple user scenarios
 
 ## Scenario 1
+At least 90% of this is in place, so this should be possible by **August 1**.
+
 * user creates a project
-* user registers a fastq file, adds metadata about file
-* system prompts to create specimen
+* user registers a fastq file located on an Agave system
+* user adds metadata about the fastq file based on a template, plus two fields that they add themselves.
+* system prompts user to create specimen
 * user creates specimen, adds metadata
-* user registers another identifier for the same file
 * user creates a process, specifies fastq file as input, provides metadata about process
 * user registers 3 more fastq files, adds metadata
 * user creates 2 new specimens, one of which is associated with two of the fastq files
 * user creates 3 new instances of the same process, using each of the new fastq files as input
 * user registers data files as output of processes
+* user registers SRA identifiers for the 4 existing fastq files
+* user creates a dataset consisting of the 4 fastq files and requests a DOI
+* system pulls metadata from project, files, and specimens to populate Datacite metadata file, prompts user to check suggestions and supply missing values.
+* user approves metadata and requests DOI
+* system generates DOI (and shadow ARK) and registers those IDs with IDS.
+* dataset becomes public
 
 ## Scenario 2
+This matches requirements for the NEON use case. Should be ready by **September 15**.
+
 * user creates a project
-* user adds 8 specimens (6 raw and 2 pooled)
+* user registers 8 specimens (6 raw and 2 pooled) and adds metadata
 * user creates to processes for specimen pooling. Each process has 3 specimens as input and one as output.
-* user creates 2 processes for metagenomic sequencing, specifies pooled specimens as input
-* user registers 2 new files and specifies that they are output of the metagenomic sequencing processes* user creates a project
+* user creates a process for metagenomic sequencing, specifies a pooled specimen as input, supplies metadata
+* user duplicates the above process for the other pooled specimen
+* user registers 2 new files and specifies that they are output of the metagenomic sequencing processes
+* user requests ARKs for each object in the project
+* system uses supplied metadata to generate files for each object
+* user reviews metadata and requests ARKs.
+* system generates ARKs and registers the IDs with IDS.
 
 ## Scenario 3
+The requirements for this are very similar to scenario 2. This should be ready by **September 15**.
 * user adds 6 specimens, all metadata is the same for them, except one field is unique (local identifier)
-* user registers six sequence files, each associated with one of the specimens (is there a way that we can then automatically generate the process IDs, without them having to explicitly create processes?)
+* user registers six sequence files with local identifiers, each associated with one of the specimens
+* system prompts user to create 6 processes
+* user creates six sequencing processes (specimens as input, sequence files as outputs)
 * user registers a variation file
 * system prompts user to create process
 * user creates variant detection process, specifies 6 sequence files as input, variant file as output
-* user requests a DOI for the dataset, wants a separate PID for the variant file and one for the whole dataset containing the varient file plus six fastq files.
+* user registers 6 SRA identifiers for the sequences
+* user creates a dataset that contains the variation file.
+* user uploads/registers a readme file to describe the dataset, location of inputs, specimens, etc.
+* user wants a separate PID for the variant file and one for the whole dataset containing the varient file plus six fastq files. Since the fastq files are already in SRA, and not part of the final dataset, system suggests ARKs for the fastq files and a DOI for the dataset.
+* system suggests metadata for ARKs, based on the data associated with the files and their specimens
+* user edits metadata and requests ARKs
+* system issues ARKs, registers them with IDS
+* user requests a DOI for the dataset (with the variant file and the readme).
+* system suggests metadata for DOI, user edits and requests DOI
+* system generated DOI and registers it with IDS
 
 ##Scenario 4
 * user creates a project
@@ -38,6 +65,7 @@ These will allow us to complete step 6 in the [SOP for contributor use cases] (h
 * user registers 1000 sequence files, and associates each one with a specimen
 * system automatically creates sequencing process IDs
 * user requests 20 PIDs for groups of images based on some metadata associated with those images
+
 
 ## Use Case 1
 
