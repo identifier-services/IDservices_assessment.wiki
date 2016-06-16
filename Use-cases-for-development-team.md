@@ -3,7 +3,7 @@ These will allow us to complete step 6 in the [SOP for contributor use cases] (h
 # User scenarios
 
 ## Scenario 1
-At least 90% of this is in place, so this should be possible by **August 1**.
+At least 90% of this is in place, so the first part should be possible by **July 15** (everything up to DOI request) and the full scenario by  **August 1**.
 
 * user creates a project
 * user registers a fastq file located on an Agave system
@@ -16,7 +16,11 @@ At least 90% of this is in place, so this should be possible by **August 1**.
 * user creates 3 new instances of the same process, using each of the new fastq files as input
 * user registers data files as output of processes
 * user registers SRA identifiers for the 4 existing fastq files
-* user creates a dataset consisting of the 4 fastq files and requests a DOI
+* user creates a dataset consisting of the 4 fastq files 
+
+**Everything above should be done by July 15.**
+
+* users requests a DOI
 * system pulls metadata from project, files, and specimens to populate Datacite metadata file, prompts user to check suggestions and supply missing values.
 * user approves metadata and requests DOI
 * system generates DOI (and shadow ARK) and registers those IDs with IDS.
