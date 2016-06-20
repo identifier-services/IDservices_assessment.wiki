@@ -11,7 +11,7 @@ At least 90% of this is in place, so the first part should be possible by **July
 * system prompts user to create specimen
 * user creates specimen, adds metadata
 * user creates a process, specifies fastq file as input, provides metadata about process
-* user registers 3 more fastq files, adds metadata
+* user registers 3 more fastq files that are on an Agave system, adds metadata
 * user creates 2 new specimens, one of which is associated with two of the fastq files
 * user creates 3 new instances of the same process, using each of the new fastq files as input
 * user registers data files as output of processes
