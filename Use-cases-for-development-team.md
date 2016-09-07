@@ -2,7 +2,7 @@ These will allow us to complete step 6 in the [SOP for contributor use cases] (h
 
 # User scenarios
 
-## Scenario 1
+## Scenario 1 - Complete
 At least 90% of this is in place, so the first part should be possible by **July 15** (everything up to DOI request) and the full scenario by  **August 1**.
 
 * user creates a project
@@ -27,7 +27,7 @@ At least 90% of this is in place, so the first part should be possible by **July
 * dataset becomes public
 
 ## Scenario 2
-This matches requirements for the NEON use case. Should be ready by **September 15**.
+This matches requirements for the NEON use case. Should be ready by **September 30**.
 
 * user creates a project
 * user registers 8 specimens (6 raw and 2 pooled) and adds metadata
@@ -41,7 +41,7 @@ This matches requirements for the NEON use case. Should be ready by **September 
 * system generates ARKs and registers the IDs with IDS.
 
 ## Scenario 3
-The requirements for this are very similar to scenario 2. This should be ready by **September 15**.
+The requirements for this are very similar to scenario 2. This should be ready by **September 30**.
 * user adds 6 specimens, all metadata is the same for them, except one field is unique (local identifier)
 * user registers six sequence files with local identifiers, each associated with one of the specimens
 * system prompts user to create 6 processes
