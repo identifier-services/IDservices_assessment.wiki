@@ -78,16 +78,31 @@ This matches the requirements of the lung map use case. How will we handle the v
 * user registers 250 sequence files, and associates each one with a sequencing process and a specimen
  * user selects "add a batch of files"
  * system asks user to select the process type associated with the files
- * user selects "sequencing"
+  * user selects "sequencing"
+ * system asks if the files are input or output of the process
+  * user selects "output"
+ * system prompts user to enter metadata about the sequencing process
+  * user selects "apply same metadata to all sequencing processes"
+  * user manually enters the metadata for the sequencing process
  * system prompts user to select a folder in a registered system containing all the files
- * system creates 1000 file objects 
- * system creates 1000 process objects of the type "sequencing"
+ * system creates 250 process objects of the type "sequencing"
+ * system creates 250 file objects (of type sequence) and associates each one with a single process object of the type sequencing.
 
-* user registers 1000 image files stored on CyVerse Bisque (URLs, but also an Agave system) and associates each one with a in situ hybridization (ISH) process
+* user registers 1000 image files stored on CyVerse Bisque (URLs, but also an Agave system) and associates each one with an imaging process
+ * user selects "add a batch of files"
+ * system asks user to select the process type associated with the files
+ * user selects "ISH imaging"
+ * system asks if the files are input or output of the process
+  * user selects "output"
+ * system prompts user to enter metadata about the imaging process.
+  * user selects "apply different metadata to each image"
+  * user uploads a CSV file containing 1000 rows (one per image), with columns for image name, and other columns for additional metadata about the imaging processes
+ * system prompts user to select a folder in a registered system containing all the files
+ * system creates 1000 process objects of the type imaging and associates each one to a
+ * system creates 1000 file objects (of type image) and associates each one with a single process object of the type imaging, based on the image name supplied in the metadata file.
 
-* user creates a new process, with type "imaging"
-associates them with 4 images each
-* system automatically creates sequencing process IDs
+##Scenario 5 
+This is a continuation of Scenario 4
 * user creates 250 datasets. Each dataset contains the images from a single specimen.
 * user requests PIDs for each of the 250 datasets
 * user creates 10 datasets of 100 images, each based on a development stage/specimen combination
