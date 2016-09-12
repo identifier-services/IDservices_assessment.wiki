@@ -94,16 +94,18 @@ This matches the requirements of the lung map use case and is intended to deal w
 * system associates each sequencing process object with a single sequence file object (via the hasOutput relation).
 * system associates each sequencing process object with the correct input specimen (via the hasInput relation), based on the uploaded CSV file.
 
-5. user registers 1000 image files stored on CyVerse Bisque (URLs, but also an Agave system) and associates each one with an imaging process
+5. user registers 1000 image files stored on CyVerse Bisque and associates each one with an imaging process, a specimen, and a probe. Although CyVerse Bisquue files are technically on an Agave system, they are not stored in folders, so the user will have to provide a list with the URL for each image.
 * user selects "add a batch of files"
 * system asks user to select a process type for which the files are an output
- * user selects "ISH imaging"
-
-* system asks user to specify the input(s) for the process
- * user selects "ISH imaging"
+ * user selects "imaging"
+* system asks user to specify the input(s) for the imaging process
+ * user selects "specimen" and "probe"
 * system prompts user to enter metadata about the imaging process.
- * user selects "apply different metadata to each image"
- * user uploads a CSV file containing 1000 rows (one per image), with columns for image name, and other columns for additional metadata about the imaging processes
+ * user selects "apply same metadata to all imaging processes"
+ * user manually enters the metadata for the imaging process
+
+* system prompts user to enter links between the processes and the inputs
+ *  user uploads a CSV file with two columns, one for the sequence file names and one for the specimenIDs (registered in step 2)
 
  * system prompts user to enter metadata about the imaging process.
   * user selects "apply different metadata to each image"
