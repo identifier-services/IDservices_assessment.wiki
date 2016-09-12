@@ -68,7 +68,7 @@ This matches the requirements of the lung map use case. How will we handle the v
 
 * user registers 1000 image files stored on CyVerse Bisque (URLs, but also an Agave system)
 * user adds metadata for each specimen:
-* * user selects "add batch of specimens"
+** user selects "add batch of specimens"
 * * system prompts for upload of a csv file containing one row per specimen, for 250 specimens total
 * * system creates objects for 250 specimens and assigns metadata per row of the spreadsheet
 
