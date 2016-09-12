@@ -57,7 +57,7 @@ The requirements for this are very similar to scenario 2. This should be ready b
 * user edits metadata and requests ARKs
 * system issues ARKs, registers them with IDS
 * user requests a DOI for the dataset (with the variant file and the readme).
-* ***New: user specifies that 6 fastq files are partOf the dataset that has the DOI, using the partOf relation to link the ARKs to the newly requested DOI.***
+* **New: user specifies that 6 fastq files are partOf the dataset that has the DOI, using the partOf relation to link the ARKs to the newly requested DOI.**
 * system suggests metadata for DOI, user edits and requests DOI
 * system generated DOI and registers it with IDS
 
@@ -65,11 +65,22 @@ The requirements for this are very similar to scenario 2. This should be ready b
 This matches the requirements of the lung map use case. How will we handle the volume of files here? This should be done by **October 1**.
 
 * user creates a project
+
 * user registers 1000 image files stored on CyVerse Bisque (URLs, but also an Agave system)
-* user adds metadata for each image (not by hand, that is for sure!)
-* system prompts for specimen creation
-* user creates 250 specimens and associates them with 4 images each
+* user adds metadata for each specimen:
+* * user selects "add batch of specimens"
+* * system prompts for upload of a csv file containing one row per specimen, for 250 specimens total
+* * system creates objects for 250 specimens and assigns metadata per row of the spreadsheet
+
+* user creates probes:
+* * user selects "add probe" 4 times
+* * user supplies metadata for each probe manually (later we can make this a batch operation as well)
+
 * user registers 1000 sequence files, and associates each one with a specimen
+* * we need a way to do this in bulk
+
+* user creates a new process, with type "imaging"
+associates them with 4 images each
 * system automatically creates sequencing process IDs
 * user creates 250 datasets. Each dataset contains the images from a single specimen.
 * user requests PIDs for each of the 250 datasets
