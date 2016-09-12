@@ -57,6 +57,7 @@ The requirements for this are very similar to scenario 2. This should be ready b
 * user edits metadata and requests ARKs
 * system issues ARKs, registers them with IDS
 * user requests a DOI for the dataset (with the variant file and the readme).
+* ***New: user specifies that 6 fastq files are partOf the dataset that has the DOI, using the partOf relation to link the ARKs to the newly requested DOI.***
 * system suggests metadata for DOI, user edits and requests DOI
 * system generated DOI and registers it with IDS
 
