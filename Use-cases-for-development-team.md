@@ -27,7 +27,7 @@ At least 90% of this is in place, so the first part should be possible by **July
 * dataset becomes public
 
 ## Scenario 2
-This matches requirements for the NEON use case. This use case is on hold.
+This matches requirements for the NEON use case. **This use case is on hold.**
 
 * user creates a project
 * user registers 8 specimens (6 raw and 2 pooled) and adds metadata
@@ -41,7 +41,7 @@ This matches requirements for the NEON use case. This use case is on hold.
 * system generates ARKs and registers the IDs with IDS.
 
 ## Scenario 3
-The requirements for this are very similar to scenario 2. This should be ready by **September 30**.
+The requirements for this are very similar to scenarios 1 and 2. This should be ready by **September 30**.
 The addition to this use case is that it allows users to specify relations between different datasets by linking their PIDs using the partOf relation.
 
 * user adds 6 specimens, all metadata is the same for them, except one field is unique (local identifier)
@@ -64,47 +64,46 @@ The addition to this use case is that it allows users to specify relations betwe
 * system generated DOI and registers it with IDS
 
 ##Scenario 4
-This matches the requirements of the lung map use case. How will we handle the volume of files here? This should be done by **October 15**.
+This matches the requirements of the lung map use case and is intended to deal with high numbers of files. This should be done by ~October 15.
 
-* user creates a project
+1. user creates a project
 
-1. user adds 250 specimens with corresponding metadata:
- * user selects "add batch of specimens"
- * system prompts for upload of a csv file containing one row per specimen, for 250 specimens total
- * system creates objects for 250 specimens and assigns metadata per row of the spreadsheet
+2. user adds 250 specimens with corresponding metadata:
+* user selects "add batch of specimens"
+* system prompts for upload of a csv file containing one row per specimen, for 250 specimens total
+* system creates objects for 250 specimens and assigns metadata per row of the spreadsheet
 
-2. user creates probes:
+3. user creates probes:
  * user selects "add probe" 4 times
  * user supplies metadata for each probe manually (later we can make this a batch operation)
 
-3. user registers 250 sequence files, and associates each one with a sequencing process and a specimen
- * user selects "add a batch of files"
- * system asks user to select a process type for which the files are an output
-  * user selects "sequencing"
- * system asks user to specify the input(s) for the processes
-  * user selects "specimens"
- * system prompts user to enter metadata about the sequencing process
-  * user selects "apply same metadata to all sequencing processes"
-  * user manually enters the metadata for the sequencing process
- * system prompts user to enter links between the processes and the inputs
-  *  user uploads a CSV file with two columns, one for the sequence file names and one for the specimenIDs (registered in step 1)
- * system prompts user to select a folder in a registered system containing all the sequence files
- * system creates 250 process objects of the type "sequencing"
- * system creates 250 file objects of type "sequence" 
- * system associates each sequence file object with a single process object of the type sequencing.
- * system associates each sequence file object with the correct sequence, based on the uploaded CSV file.
+4. user registers 250 sequence files, and associates each one with a sequencing process and a specimen
+* user selects "add a batch of files"
+* system asks user to select a process type for which the files are an output
+ * user selects "sequencing"
+* system asks user to specify the input(s) for the processes
+ * user selects "specimens"
+* system prompts user to enter metadata about the sequencing process
+ * user selects "apply same metadata to all sequencing processes"
+ * user manually enters the metadata for the sequencing process
+* system prompts user to enter links between the processes and the inputs
+ *  user uploads a CSV file with two columns, one for the sequence file names and one for the specimenIDs (registered in step 2)
+* system prompts user to select a folder in a registered system containing all the sequence files
+* system creates 250 file objects of type "sequence" 
+* system creates 250 process objects of the type "sequencing" and applies the same set of metadata to each process.
+* system associates each sequencing process object with a single sequence file object (via the hasOutput relation).
+* system associates each sequencing process object with the correct input specimen (via the hasInput relation), based on the uploaded CSV file.
 
-* user registers 1000 image files stored on CyVerse Bisque (URLs, but also an Agave system) and associates each one with an imaging process
- * user selects "add a batch of files"
+5. user registers 1000 image files stored on CyVerse Bisque (URLs, but also an Agave system) and associates each one with an imaging process
+* user selects "add a batch of files"
+* system asks user to select a process type for which the files are an output
+ * user selects "ISH imaging"
 
- * system asks user to select a process type for which the files are an output
-  * user selects "ISH imaging"
-
- * system asks user to specify the input(s) for the process
-  * user selects "ISH imaging"
- * system prompts user to enter metadata about the imaging process.
-  * user selects "apply different metadata to each image"
-  * user uploads a CSV file containing 1000 rows (one per image), with columns for image name, and other columns for additional metadata about the imaging processes
+* system asks user to specify the input(s) for the process
+ * user selects "ISH imaging"
+* system prompts user to enter metadata about the imaging process.
+ * user selects "apply different metadata to each image"
+ * user uploads a CSV file containing 1000 rows (one per image), with columns for image name, and other columns for additional metadata about the imaging processes
 
  * system prompts user to enter metadata about the imaging process.
   * user selects "apply different metadata to each image"
