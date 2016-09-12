@@ -66,18 +66,18 @@ The addition to this use case is that it allows users to specify relations betwe
 ##Scenario 4
 This matches the requirements of the lung map use case and is intended to deal with high numbers of files. This should be done by ~October 15.
 
-1. user creates a project
+* (1) user creates a project
 
-2. user adds 250 specimens with corresponding metadata:
+* (2) user adds 250 specimens with corresponding metadata:
 * user selects "add batch of specimens"
 * system prompts for upload of a csv file containing one row per specimen, for 250 specimens total
 * system creates objects for 250 specimens and assigns metadata per row of the spreadsheet
 
-3. user creates probes:
+* (3) user creates probes:
  * user selects "add probe" 4 times
  * user supplies metadata for each probe manually (later we can make this a batch operation)
 
-4. user registers 250 sequence files, and associates each one with a sequencing process and a specimen
+* (4) user registers 250 sequence files, and associates each one with a sequencing process and a specimen
 * user selects "add a batch of files"
 * system asks user to select a process type for which the files are an output
  * user selects "sequencing"
