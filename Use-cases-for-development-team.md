@@ -65,6 +65,7 @@ The addition to this use case is that it allows users to specify relations betwe
 
 ##Scenario 4
 This matches the requirements of the lung map use case and is intended to deal with high numbers of files. This should be done by ~October 15.
+
 **(1) user creates a project**
 
 **(2) user adds 250 specimens with corresponding metadata:**
@@ -87,39 +88,42 @@ This matches the requirements of the lung map use case and is intended to deal w
  * user manually enters the metadata for the sequencing process
 * system prompts user to enter links between the processes and the inputs
  *  user uploads a CSV file with two columns, one for the sequence file names and one for the specimenIDs (registered in step 2)
-* system prompts user to select a folder in a registered system containing all the sequence files
+* system prompts user to specify the location of the files
+ * user selects "files are on a registered Agave system"
+ * user selects a folder in a registered system containing all the sequence files
 * system creates 250 file objects of type "sequence" 
 * system creates 250 process objects of the type "sequencing" and applies the same set of metadata to each process.
 * system associates each sequencing process object with a single sequence file object (via the hasOutput relation).
 * system associates each sequencing process object with the correct input specimen (via the hasInput relation), based on the uploaded CSV file.
 
-5. user registers 1000 image files stored on CyVerse Bisque and associates each one with an imaging process, a specimen, and a probe. Although CyVerse Bisquue files are technically on an Agave system, they are not stored in folders, so the user will have to provide a list with the URL for each image.
+**(5) user registers 1000 image files stored on CyVerse Bisque and associates each one with an imaging process, a specimen, and a probe.**
+
+Although CyVerse Bisque files are technically on an Agave system, they are not stored in folders, so the user will have to provide a list with the URL for each image.
+
 * user selects "add a batch of files"
 * system asks user to select a process type for which the files are an output
  * user selects "imaging"
 * system asks user to specify the input(s) for the imaging process
  * user selects "specimen" and "probe"
+ * **Do we really need to register probes, or could they just be included as metadata on the images?**
 * system prompts user to enter metadata about the imaging process.
  * user selects "apply same metadata to all imaging processes"
  * user manually enters the metadata for the imaging process
-
 * system prompts user to enter links between the processes and the inputs
- *  user uploads a CSV file with two columns, one for the sequence file names and one for the specimenIDs (registered in step 2)
-
- * system prompts user to enter metadata about the imaging process.
-  * user selects "apply different metadata to each image"
-  * user uploads a CSV file containing 1000 rows (one per image), with columns for image name, and other columns for additional metadata about the imaging processes
-
- * system prompts user to select a folder in a registered system containing all the files
- * system creates 1000 process objects of the type imaging and associates each one to a
- * system creates 1000 file objects (of type image) and associates each one with a single process object of the type imaging, based on the image name supplied in the metadata file.
-
-* user specifies the inputs for the imaging processes
+ *  user uploads a CSV file with three columns, one for the image file names, one for the specimenIDs (registered in step 2), and one for the probeIDs (registered in step 3).
+* system prompts user to specify the location of the files
+ * user selects "register files by URL"
+ * user uploads a CSV file that contains a list of the URLs for 1000 images on Bisque
+  * **How to deal with authentication? Should we require the images to be in a folder on an Agave system? Are James's images already in a folder?"
+* system creates 1000 file objects of type image
+* system creates 1000 objects of the type "imaging" and applies the same set of metadata to each process.
+* system associates each imaging process object with a single image file object (via the hasOutput relation).
+* system associates each imaging process object with the correct input specimen and probe (via the hasInput relation), based on the uploaded CSV file.
 
 ##Scenario 5 
-This is a continuation of Scenario 4
+This is a continuation of Scenario 4. **Under construction**
 * user creates 250 datasets. Each dataset contains the images from a single specimen.
-* user requests PIDs for each of the 250 datasets
+* user requests and ARK for each of the 250 datasets
 * user creates 10 datasets of 100 images, each based on a development stage/specimen combination
 * user requests 10 DOIs for the above datasets. 
 * system gathers metadata for user to review
