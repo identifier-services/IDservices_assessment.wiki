@@ -76,6 +76,7 @@ This matches the requirements of the lung map use case and is intended to deal w
 **(3) user creates probes:**
  * user selects "add probe" 4 times
  * user supplies metadata for each probe manually (later we can make this a batch operation)
+ * **Do we really need to register probes, or could they just be included as metadata on the images? This seems a bit outside our perview.**
 
 **(4) user registers 250 sequence files, and associates each one with a sequencing process and a specimen**
 * user selects "add a batch of files"
@@ -105,7 +106,6 @@ Although CyVerse Bisque files are technically on an Agave system, they are not s
  * user selects "imaging"
 * system asks user to specify the input(s) for the imaging process
  * user selects "specimen" and "probe"
- * **Do we really need to register probes, or could they just be included as metadata on the images?**
 * system prompts user to enter metadata about the imaging process.
  * user selects "apply same metadata to all imaging processes"
  * user manually enters the metadata for the imaging process
