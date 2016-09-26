@@ -68,17 +68,20 @@ This matches the requirements of the lung map use case and is intended to deal w
 
 **(1) user creates a project**
 
-**(2) user adds 250 specimens with corresponding metadata:**
+**(2) user adds 200 specimens with corresponding metadata:**
 * user selects "add batch of specimens"
 * system prompts for upload of a csv file containing one row per specimen, for 250 specimens total
-* system creates objects for 250 specimens and assigns metadata per row of the spreadsheet
+* system creates objects for 200 specimens and assigns metadata per row of the spreadsheet
 
-**(3) user creates probes:**
- * user selects "add probe" 4 times
- * user supplies metadata for each probe manually (later we can make this a batch operation)
- * **Do we really need to register probes, or could they just be included as metadata on the images? This seems a bit outside our perview.**
+**(3) user adds 800 probes with corresponding metadata:**
+ * Probes are another kind of material entity (like specimens). Each probe is associated with a short sequence file (fasta?) and a gene. The same probe can be used on multiple specimens. 
+ * A single gene can have multiple probes associated with it. This suggests that we may need an object for genes. Genes they are used as the basis for datasets (all data associated with a gene). However, we may be able to do this with metadata.
+ * user selects "add probe"
+ * user selects "add batch of probes"
+ * system prompts for upload of a csv file containing one row per probe, for 800 probes total
+ * system creates objects for 800 probes and assigns metadata per row of the spreadsheet
 
-**(4) user registers 250 sequence files, and associates each one with a sequencing process and a specimen**
+**(4) user registers 800 sequence files, and associates each one with an ISH process and a probe**
 * user selects "add a batch of files"
 * system asks user to select a process type for which the files are an output
  * user selects "sequencing"
@@ -97,7 +100,7 @@ This matches the requirements of the lung map use case and is intended to deal w
 * system associates each sequencing process object with a single sequence file object (via the hasOutput relation).
 * system associates each sequencing process object with the correct input specimen (via the hasInput relation), based on the uploaded CSV file.
 
-**(5) user registers 1000 image files stored on CyVerse Bisque and associates each one with an imaging process, a specimen, and a probe.**
+**(5) user registers 1600 image files stored on CyVerse Bisque and associates each one with an imaging process, a specimen, and a probe.**
 
 Although CyVerse Bisque files are technically on an Agave system, they are not stored in folders, so the user will have to provide a list with the URL for each image.
 
