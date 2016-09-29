@@ -17,4 +17,4 @@ A dataset only contains files, and all files must be part of the same project.
 ## Issue 1: Count of metadata
 When bulk of metadata registered in the agave system, it is hard to get the count or other aggregate measures over a large set of metadata. Agave provides search/query on metadata but no existing aggregate functions. In the case of user of portal searching a set of metadata, the number of returned results might exceed the limitation (by default 100). But we don't know if it is exactly 100 or greater than 100. 
 
-Workaround: using Agave CLI, pagination by using combination of -o and -l can get the count of a search. Such feature not available in agavepy.
+Workaround: Using Agave CLI, pagination by using combination of -o and -l can get the count of a search. Agavepy should have similar parameter setup.
