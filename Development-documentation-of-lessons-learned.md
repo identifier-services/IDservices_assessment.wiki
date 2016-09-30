@@ -12,6 +12,16 @@ We needed to add a new object to the model for "dataset". A dataset is a subclas
 A dataset only contains files, and all files must be part of the same project.
 
 # Web Portal
+## Issue 1: Bulk Registration (Solved)
+In scenario 4, when user registers large number of specimens/probes, it could take a long time for the system to handle and register each metadata instance on Agave system. We would like to have some asynchronous work flow so that user does not have to wait until the web portal finishes its work. 
+
+Agave app vs. Celery
+We originally planned to develop an Agave app to do the bulk registration work and notify the system when the work is done. This solution turns out to be not ideal because of the following reason: 
+1. In order to specify the input for Agave app, we need to transmit all the metadata info through network, which is very cost. 
+2. Within Agave app, it is not easy to register metadata (input needs to be formatted as json). Otherwise, we might have a similar situation that creating Agave client within an Agave app (like the very old checksum app version). Also, we have already implemented data model for the web portal, it makes much more sense to directly apply that. 
+3. Unlike the checksum app, registering bulk metadata does not involve lots of disk usage. 
+
+Celery is great in building a queueing system for workers to finish assigned tasks. It can use different databases as broker, by default we use RabbitMQ. Celery can be powerful to run task in parallel. You can specify how many workers you want and how tasks would be queued and assigned to each worker. Meanwhile, celery is compatible with existing django-python framework very well. Perfect fit in our case.
 
 # Agave API
 ## Issue 1: Count of metadata
