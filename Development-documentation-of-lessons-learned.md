@@ -29,6 +29,8 @@ When bulk of metadata registered in the agave system, it is hard to get the coun
 
 Workaround: Using Agave CLI, pagination by using combination of -o and -l can get the count of a search. Agavepy should have similar parameter setup.
 
+Followup: Since each specimen and probe is treated as metadata as nature, when requesting project.parts, only the first 100 results are returned. So even the project has specimen as a part, it will not be able to shown in the page.
+
 ## Issue 2: Navigate/Search in viewing large number of metadata
 Once bulk specimens/probes have been registered in the agave system, we need a new front-end interface for users to access the registered metadata. The original tree structure hierarchy would not look so nice when there are tons of metadata under a particular project. 
 
