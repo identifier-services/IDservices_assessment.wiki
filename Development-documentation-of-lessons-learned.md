@@ -63,5 +63,8 @@ A pagination app is used in the front-end to navigate and access bulk metadata f
 TODO:
 The pagination app is now reflected on the project view for navigating bulk probes. Since it is very common to use pagination in viewing specimens, processes, or other bulk metadata, it would be good to package the pagination app in an Angular directive. In this way, it can be plugin and play. To implement that, you would need to make it as an self-contained module with its own controller and services for retrieving data. Also, one tricky thing is you might want to isolate the scope from outside front-end and inside controllers/services, depending on the way of implementation. Reference: https://docs.angularjs.org/guide/directive
 
+TODO:
+Routing needs to be updated original views so that new UI using Angular would be reflected in viewing different entities.
+
 
 
