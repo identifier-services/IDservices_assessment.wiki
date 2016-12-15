@@ -36,6 +36,13 @@ Once bulk specimens/probes have been registered in the agave system, we need a n
 
 Thoughts: Since we don't have to provide a whole list of metadata, a search interface might be helpful to locate a specific metadata. Based on Issue1, returning a whole list of metadata can be cost.
 
+## Location check
+We have three types of source for the files on ids: SRA, agave url, external url. For a SRA file, we check its location by ping the public web interface provided by NCBI. The general URL prefix for the web api is https://www.ncbi.nlm.nih.gov/public/?/ftp/sra/sra-instant/reads/ByRun/sra/ and then followed by a suffix composing of SRA number, for example, SRR/SRR292/SRR292241/SRR292241.sra.
+
+For the files on agave, we use agave's api files-list to check whether it is still exists on the agave. System id and agave url are needed to check the location.
+
+For external files, we simply ping the URL to get the file. Therefore, the URL provided should directly take you to download the file.
+
 # Angular
 Angular is Google's front-end framework for web applications. It is used in this project primarily to manage the front-end codes in a cleaner and efficient way. In particular, Angular well handles the modularization and dependencies injections for the ids portal. The basic angular modules in the ids project is listed as below.
 
