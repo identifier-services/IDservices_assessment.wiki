@@ -23,27 +23,7 @@ We originally planned to develop an Agave app to do the bulk registration work a
 
 Celery is great in building a queueing system for workers to finish assigned tasks. It can use different databases as broker, by default we use RabbitMQ. Celery can be powerful to run task in parallel. You can specify how many workers you want and how tasks would be queued and assigned to each worker. Meanwhile, celery is compatible with existing django-python framework very well. Perfect fit in our case.
 
-# Agave API
-## Issue 1: Count of metadata (solved)
-When bulk of metadata registered in the agave system, it is hard to get the count or other aggregate measures over a large set of metadata. Agave provides search/query on metadata but no existing aggregate functions. In the case of user of portal searching a set of metadata, the number of returned results might exceed the limitation (by default 100). But we don't know if it is exactly 100 or greater than 100. 
-
-Workaround: Using Agave CLI, pagination by using combination of -o and -l can get the count of a search. Agavepy should have similar parameter setup.
-
-Followup: Since each specimen and probe is treated as metadata as nature, when requesting project.parts, only the first 100 results are returned. So even the project has specimen as a part, it will not be able to shown in the page.
-
-## Issue 2: Navigate/Search in viewing large number of metadata (solved)
-Once bulk specimens/probes have been registered in the agave system, we need a new front-end interface for users to access the registered metadata. The original tree structure hierarchy would not look so nice when there are tons of metadata under a particular project. 
-
-Thoughts: Since we don't have to provide a whole list of metadata, a search interface might be helpful to locate a specific metadata. Based on Issue1, returning a whole list of metadata can be cost.
-
-## Location check
-We have three types of source for the files on ids: SRA, agave url, external url. For a SRA file, we check its location by ping the public web interface provided by NCBI. The general URL prefix for the web api is https://www.ncbi.nlm.nih.gov/public/?/ftp/sra/sra-instant/reads/ByRun/sra/ and then followed by a suffix composing of SRA number, for example, SRR/SRR292/SRR292241/SRR292241.sra.
-
-For the files on agave, we use agave's api files-list to check whether it is still exists on the agave. System id and agave url are needed to check the location.
-
-For external files, we simply ping the URL to get the file. Therefore, the URL provided should directly take you to download the file.
-
-# Angular
+## Angular
 Angular is Google's front-end framework for web applications. It is used in this project primarily to manage the front-end codes in a cleaner and efficient way. In particular, Angular well handles the modularization and dependencies injections for the ids portal. The basic angular modules in the ids project is listed as below.
 
 app module (parent module)
@@ -65,6 +45,28 @@ The pagination app is now reflected on the project view for navigating bulk prob
 
 TODO:
 Routing needs to be updated original views so that new UI using Angular would be reflected in viewing different entities.
+
+# Agave API
+## Issue 1: Count of metadata (solved)
+When bulk of metadata registered in the agave system, it is hard to get the count or other aggregate measures over a large set of metadata. Agave provides search/query on metadata but no existing aggregate functions. In the case of user of portal searching a set of metadata, the number of returned results might exceed the limitation (by default 100). But we don't know if it is exactly 100 or greater than 100. 
+
+Workaround: Using Agave CLI, pagination by using combination of -o and -l can get the count of a search. Agavepy should have similar parameter setup.
+
+Followup: Since each specimen and probe is treated as metadata as nature, when requesting project.parts, only the first 100 results are returned. So even the project has specimen as a part, it will not be able to shown in the page.
+
+## Issue 2: Navigate/Search in viewing large number of metadata (solved)
+Once bulk specimens/probes have been registered in the agave system, we need a new front-end interface for users to access the registered metadata. The original tree structure hierarchy would not look so nice when there are tons of metadata under a particular project. 
+
+Thoughts: Since we don't have to provide a whole list of metadata, a search interface might be helpful to locate a specific metadata. Based on Issue1, returning a whole list of metadata can be cost.
+
+## Location check
+We have three types of source for the files on ids: SRA, agave url, external url. For a SRA file, we check its location by ping the public web interface provided by NCBI. The general URL prefix for the web api is https://www.ncbi.nlm.nih.gov/public/?/ftp/sra/sra-instant/reads/ByRun/sra/ and then followed by a suffix composing of SRA number, for example, SRR/SRR292/SRR292241/SRR292241.sra.
+
+For the files on agave, we use agave's api files-list to check whether it is still exists on the agave. System id and agave url are needed to check the location.
+
+For external files, we simply ping the URL to get the file. Therefore, the URL provided should directly take you to download the file.
+
+
 
 
 
