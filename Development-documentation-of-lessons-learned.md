@@ -36,3 +36,16 @@ Once bulk specimens/probes have been registered in the agave system, we need a n
 
 Thoughts: Since we don't have to provide a whole list of metadata, a search interface might be helpful to locate a specific metadata. Based on Issue1, returning a whole list of metadata can be cost.
 
+# Angular
+Angular is Google's front-end framework for web applications. It is used in this project primarily to manage the front-end codes in a cleaner and efficient way. In particular, Angular well handles the modularization and dependencies injections for the ids portal. The basic angular modules in the ids project is listed as below.
+
+app module
+ - data module
+ - datasets module
+ - layout module
+ - probes module
+ - processes module
+ - projects module
+ - specimen module
+
+Each module has corresponding services and controllers to support retrieving data from back-end and render how it looks in the front-end.
