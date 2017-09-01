@@ -61,6 +61,9 @@ The fastq files are in following directory : /corral-tacc/tacc/iplant/vaughn/spr
 
 There are two paired-ended fastq files for each genotype [genotype]_all3_R1_val_1.fq and [genotype]_all3_R2_val_2.fq
 
+The way to convert .sra to .fastq (same as .fq) is use fastq-dump from sratoolkit. 
+We have sratoolkit installed on our system and the instructions on how to use it can be found in this link http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=toolkit_doc&f=fastq-dump
+
 ### Status
 * Study is complete and published. 
 * Variation data housed on Corral, but does not yet have a DOI. Sequence files on SRA.
@@ -70,9 +73,6 @@ There are two paired-ended fastq files for each genotype [genotype]_all3_R1_val_
 ## Lungmap images and RNA sequences
 
 Creator: James Carson
-
-The way to convert .sra to .fastq (same as .fq) is use fastq-dump from sratoolkit. 
-We have sratoolkit installed on our system and the instructions on how to use it can be found in this link http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=toolkit_doc&f=fastq-dump
 
 The test case that we discussed that appeared to be most appropriate is part of the NHLBI LungMAP initiative (http://grants.nih.gov/grants/guide/rfa-files/RFA-HL-14-008.html).  TACC is a participant in one of the LungMAP research centers (the one led by Pacific Northwest National Laboratory (PNNL)) – the Center for Lung Imaging and Omics.  The data I work with here at TACC as part of this Center is the imaging data.
 
