@@ -7,14 +7,14 @@ Description: Genomic variation obtained from analysis of high throughput sequenc
 
 Subject/Keywords: rice, genomic variants, high throughput sequencing
 
-###Status
+### Status
 * Study is complete and published. 
 * Data is published in CyVerse and Dryad, has two DOIs.
 * Mapped to data model
 * This dataset was used to test the identity algorithms.
 * Once the portal is ready for user testing, we can ask Jorge to register his files.
 
-##NEON microbial data
+## NEON microbial data
 Creator: Lee Stanish
 
 Description: 
@@ -30,7 +30,7 @@ A suite of environmental metadata also exist at NEON on networked drives. The pu
 
 There are approximately ~140 metagenomes and ~1500 marker gene samples.
 
-###Status
+### Status
 * Data generation is ongoing, but a public set of data is ready for testing.
 * Mapped to data model.
 * Need to assess user requirements.
@@ -61,13 +61,13 @@ The fastq files are in following directory : /corral-tacc/tacc/iplant/vaughn/spr
 
 There are two paired-ended fastq files for each genotype [genotype]_all3_R1_val_1.fq and [genotype]_all3_R2_val_2.fq
 
-###Status
+### Status
 * Study is complete and published. 
 * Variation data housed on Corral, but does not yet have a DOI. Sequence files on SRA.
 * Mapped to data model
 * User requirements assessed.
 
-##Lungmap images and RNA sequences
+## Lungmap images and RNA sequences
 
 Creator: James Carson
 
@@ -88,7 +88,7 @@ BCM is collecting High-Throughput mRNA in situ Hybridization (HT-ISH) images.  B
  
 Images from PNNL are a type of mass-spec imaging.  This method essentially produces hundreds of images from a single tissue section.  Like HT-ISH, the specimen information needs to be tracked, and the images with metadata needs to be tracked.
 
-###Status
+### Status
 * Study is near completion. 
 * Image data house on Corral, to be published via CyVerse Bisque.
 * Mapped to data model.
