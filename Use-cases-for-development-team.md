@@ -63,7 +63,7 @@ The addition to this use case is that it allows users to specify relations betwe
 * system suggests metadata for DOI, user edits and requests DOI
 * system generates DOI and registers it with IDS
 
-##Scenario 4
+## Scenario 4
 This matches the requirements of the lung map use case and is intended to deal with high numbers of files. This should be done by ~October 15.
 
 **(1) user creates a project**
