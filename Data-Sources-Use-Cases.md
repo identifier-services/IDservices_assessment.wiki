@@ -94,16 +94,18 @@ Images from PNNL are a type of mass-spec imaging.  This method essentially produ
 * Mapped to data model.
 * Initial user requirements assessed. 
 
-##1KP data
+## 1KP data
 Creator: 1KP consortium
 Contact: Jim Lebens-Mack, University of Georgia
 Description: 1000 plant genomes, currently stored in multiple location. Use case for data identity checks.
 
+### Status
+* Multiple publications have already come out of this project.
 
-##i5K data (pending)
+## i5K data (pending - never used this case)
 Creator: Various at USDA
 Contact: Cyndy Parr USDA NAL, Monica Poelchau USDA-ARS
 Description: 5000 insect genomes in various states of completion. Will need to store sequence data in USDA library, in NCBI, maybe in iPlant.
 
-###Status
+### Status
 This use case is in reserve, in case we need more use cases.
