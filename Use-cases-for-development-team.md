@@ -1,5 +1,8 @@
 These will allow us to complete step 6 in the [SOP for contributor use cases] (https://github.com/identifier-services/IDservices_assessment/wiki/SOP-for-analyzing-contributor-use-cases).
 
+Note that numbers of files, specimens, etc. in these scenarios are for illustration only, not actual numbers.
+Scenarios are generic, not meant to support only a single use case.
+
 # User scenarios
 
 ## Scenario 1 - Complete
