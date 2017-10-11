@@ -109,7 +109,7 @@ Although CyVerse Bisque files are technically on an Agave system, they are not s
 * system associates each ISH imaging process object with a single image file object (via the hasOutput relation).
 * system associates each imaging process object with the correct input specimen and probe (via the hasInput relation), based on the uploaded CSV file.
 
-##Scenario 5 
+## Scenario 5 
 This is a continuation of Scenario 4. **Under construction**
 * user creates 250 datasets. Each dataset contains the images from a single specimen.
 * user requests and ARK for each of the 250 datasets
